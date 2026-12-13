@@ -53,6 +53,7 @@ UXとアクセシビリティを重視したWebアプリを短期間で複数開
 | **Between** | 数値感覚を問うミニゲーム | [📱 Demo](https://between-theta.vercel.app/) / [💻 Repo](https://github.com/yuji-oonaka/between.git) |
 | **High-Just-Low** | 直感的な数値予測ゲーム | [📱 Demo](https://high-just-low.vercel.app/) / [💻 Repo](https://github.com/yuji-oonaka/High-Just-Low.git) |
 | **動物クイズ** | 幼児向けの音声インタラクションアプリ | [📱 Demo](https://animal-quiz-puce.vercel.app/) / [💻 Repo](https://github.com/yuji-oonaka/animal-quiz.git) |
+| **レジさばき** | 現金・お釣り暗算と財布管理で脳を鍛えるレジ会計トレーニングゲーム | [📱 Demo](https://regi-sabaki.vercel.app/) / [💻 Repo](https://github.com/yuji-oonaka/regi-sabaki.git) |
 
 ---
 
